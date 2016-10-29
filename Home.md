@@ -9,23 +9,23 @@ This page describes the usage of "BlackHole" algorithm implementation.
 **Installation & Running**
 
 - Download the BlackHole file in github.
-  * wget https://github.com/kujungmul/BlackHole/archive/master.zip
+  * wget https://github.com/jaegil/BlackHole/archive/master.zip
 
 - Follow these commands
   * unzip master.zip
-  * cd BlackHole-master/Debug
+  * cd BlackHole-master/BlackHole2/runConfig
 
 - Compile source codes
   * make clean
   * make all
 
 - Run the program
-  * ./BlackHole [Input Edge List FILE] [DIMENSION] [Alpha] [MinPTS] [Pruning Rate]
-  * example) ./BlackHole ../Data/football.dat 2 0.05 5 0.1
+  * ./BlackHole2 [Input Edge List FILE] [DIMENSION] [Alpha] [MinPTS] [Pruning Rate]
+  * example) ./BlackHole2 ../Data/football.dat 2 0.05 5 0.1
 
 **File & Directory Structure**
 - Debug : including make file
-- Data : football, synthetic network data & output data
+- Data : football, karate synthetic network data (N=50000)
 - src : source code and header file
 
 **Output Data**
